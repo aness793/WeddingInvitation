@@ -216,9 +216,9 @@ export default function WeddingInvitation() {
           <p className="text-[13px] italic text-[#4E584F] max-w-[290px] leading-relaxed">
             Avec leurs familles, ils ont la joie de vous convier à célébrer leur union
           </p>
-            {/* <p className="mt-4 px-3 py-1.5 rounded-xl bg-white/60 border border-[#E2D7C5] text-[24px]  text-[#4E584F] not-italic text-[#687369] w-full text-center">
-        <span className="font-semibold text-[#4E584F] not-italic"> Pas d'enfants s'il vous plaît</span>.
-        </p> */}
+            <p className="mt-4 px-3 py-1.5 rounded-xl bg-white/60 border border-[#E2D7C5] text-[px]  text-[#4E584F] not-italic text-[#687369] w-full text-center">
+        <span className="font-semibold text-[#000000] not-italic"> Pas d'enfants s'il vous plaît</span>.
+        </p>
 
           {/* Compte à rebours */}
           {/* <div className="mt-5 w-full flex items-center justify-center gap-2">
