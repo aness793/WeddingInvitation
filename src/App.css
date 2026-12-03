@@ -1,14 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
-* {
-  font-family: "Shantell Sans", cursive;
-  margin: 0;
-  padding:0;
-}
-img {
-  position: absolute;
-}
-CountdownTimer {
-  align-self: flex-end;
 
-  justify-self: end;
+@keyframes signal{
+  0%,
+    100%, 75% {
+      opacity: 1;
+      /* ON */
+    }
+  
+    25% {
+      opacity: 0;
+      /* OFF */
+    }
+}
+.kids {
+ animation: signal 2s infinite ease-in-out;
 }
